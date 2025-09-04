@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ## Foundry
 
 **Foundry is a blazing fast, portable and modular toolkit for Ethereum application development written in Rust.**
@@ -64,3 +65,7 @@ $ forge --help
 $ anvil --help
 $ cast --help
 ```
+=======
+# Foundry_FundMe
+Foundry_FundMe is a decentralized crowdfunding smart contract built with Solidity and Foundry. It allows users to fund in ETH, converts contributions using Chainlink price feeds, and enables secure owner withdrawals. Includes deployment scripts, integration/unit tests, and Etherscan verification.
+>>>>>>> 4627a5cbe5efe975f85a11c016ffeda068c8f902
